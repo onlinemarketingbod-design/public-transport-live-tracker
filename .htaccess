@@ -1,0 +1,10 @@
+# Zwischenspeicher und Einstellungen niemals direkt ausliefern
+<FilesMatch "\.(json)$">
+  Require all denied
+</FilesMatch>
+<Files "config.inc.php">
+  Require all denied
+</Files>
+
+# Web-App-Beschreibung (Startbildschirm-Symbol unter Android)
+AddType application/manifest+json .webmanifest
